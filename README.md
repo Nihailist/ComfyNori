@@ -30,7 +30,14 @@
 
 按提示允许同 Wi-Fi 连接，默认网关端口为 `8090`。保持窗口开启，在电脑上打开 [连接页](http://127.0.0.1:8090/connect) 获取二维码，直接进入第 3 步。
 
-两种方式选一种即可。其他系统请参阅[独立运行指南](docs/FRIEND_QUICKSTART.md#独立模式)。
+其他系统可在解压后的 `ComfyNori` 目录依次运行以下命令，随后在电脑上打开上面的连接页。
+
+```bash
+python3 -m pip install -r requirements.txt
+python3 gateway/gateway.py
+```
+
+两种方式选一种即可。需要改端口或目录时，请参阅[独立运行指南](docs/FRIEND_QUICKSTART.md#独立模式)。
 
 </details>
 
