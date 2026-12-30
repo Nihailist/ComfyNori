@@ -1,0 +1,61 @@
+# Android / Gradle
+build/
+.gradle/
+.idea/
+.kotlin/
+*.apk
+*.ap_
+*.iml
+local.properties
+captures/
+.cxx/
+
+# 签名
+*.keystore
+*.jks
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# 运行时数据（含隐私）
+danbooru_auth.json
+ai_config.json
+app_settings.json
+tag_meta.state.json
+tag_exists_cache.json
+anima_styles.json
+character_outfits.json
+
+.api_token
+.env
+gateway/.env
+presets/
+.thumbs/
+.tagthumbs/
+.tagexpand/
+*.log
+snapshots/
+.snap/
+
+# 系统
+.DS_Store
+Thumbs.db
+.ca-bundle.crt
+.windows-roots.pem
+# 运行时产物 / 隐私数据
+inspire_favs.json
+.inspire_favs.json
+character_outfits.json
+tag_meta.json
+tag_meta.state.json
+tag_exists_cache.json
+anima_styles.json
+mock_*.png
+.gateway_secret
+.app_outputs.json
+ComfyMobile-handover-*/
+ComfyNori-handover-*/
+ComfyNori-Gateway.zip
+AGENT.md
